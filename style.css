@@ -1,0 +1,1251 @@
+@keyframes fade{
+  from{
+  opacity:0;
+  }
+  to{
+  opacity:1;
+  }
+}
+
+
+
+
+
+@media only screen and (max-width:450px){
+  
+//The Homepage Of App//{}
+
+body{
+  color:white;
+  background-color: black;
+  background-image:url('img/spacebg.jpeg');
+  font-family: 'Times New Roman', Times, serif;
+  background-size:cover;
+  max-width:100%;
+  overflow-x:hidden;
+  overflow-y:hidden;
+  
+}
+body.blur{
+  backdrop-filter: blur(1px);
+  background-repeat: no-repeat;
+  overflow:hidden;
+}
+*{
+  padding:0;
+  margin:0;
+  font-family: 'Times New Roman', Times, serif;
+}
+.f{
+  display:flex;
+}
+.inputinfo{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:80%;
+  height:50px;
+  text-align:center;
+  font-size:1rem;
+  outline:none;
+}
+.loginbtn{
+  background-color: sandybrown;
+  border-radius:5px;
+  width:50%;
+  height:2rem;
+  color:white;
+  font-weight:800;
+  margin:1rem 0 1rem 0;
+}
+.para{
+  font-size:1rem;
+}
+.logohome{
+  margin:1rem 0 2rem 0;
+}
+.separator{
+  height:0.2px;
+  background-color:grey;
+  border-color:grey;
+}
+//The Register Page Of The App//{}
+
+.type1input{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:39%;
+  height:50px;
+  text-align:center;
+  font-size:0.8rem;
+  outline:none;
+  margin:1rem 1rem 0rem 1rem;
+}
+.type2input{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:80%;
+  height:50px;
+  text-align:center;
+  font-size:0.8rem;
+  outline:none;
+}
+.type3input{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:26.66%;
+  height:50px;
+  text-align:center;
+  font-size:0.8rem;
+  outline:none;
+  margin:1rem 0.4rem 0rem 0.5rem;
+}
+.type1label{
+  margin:0 0.5rem 0 1rem;
+  width:3000px;
+  border-color:grey;
+}
+.type2label{
+  width:300px;
+  border-color:grey;
+}
+.type3label{
+  margin:0 0.3rem 0 1.2rem;
+  width:90px;
+  border-color:grey;
+}
+
+//The homepage of the app//{}
+//The mainhome//{}
+.mainhome{
+  min-height:20vh;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  
+}
+//for chat//{}
+.managechatcon {
+  width:70px;
+  height:50px;
+  border:1px solid transparent;
+  position:relative;
+  z-index:1;
+  opacity:2;
+  top:-4.5rem;
+  right:-8rem;
+  display:fixed;
+  align-content: center;
+  justify-content: center;
+  text-align: center;
+}
+.managechatcon img{
+  position:relative;
+  z-index:1;
+  opacity:2;
+  
+}
+.managechatcon input{
+  color:gold;
+  background:transparent;
+  font-size:0.5rem;
+  border:1px solid transparent;
+  position:relative;
+  z-index:1;
+  opacity:2;
+  width:70px;
+  text-align:center;
+}
+//The Homepage Displays//{}
+//Will compose of two//{}
+//Single Chat//{}
+.recentchatdisplay{
+  border:1px solid transparent;
+  width:100%;
+  height:27.7rem;
+  margin:1rem 0 0 0;
+  overflow-y:scroll;
+  overflow-x:hidden;
+  
+  
+}
+.recentchatdisplay.close{
+  display:none;
+}
+//The Chat Display//{}
+.chatdisplayfront{
+  border:1px solid darkred;
+  width:100%;
+  height:5rem;
+}
+.chatdisplayfront img{
+  position:relative;
+  margin:0.5rem;
+}
+.chatdisplayfront input{
+  border:1px solid darkred;
+  background:transparent;
+  outline:none;
+  position:relative;
+  top:-2.8rem;
+  cursor:not-allowed;
+}
+#chatdisplayfrontname{
+  color:white;
+  font-size:1rem;
+}
+.samplemessage{
+  margin:0.5rem 0 0 5rem;
+  font-size:1rem;
+  color:grey;
+}
+//Organizations//{}
+.organizationdisplay{
+  border:1px solid darkred;
+  width:100%;
+  height:28.6rem;
+  margin:1rem 0 0 0;
+  overflow-y:scroll;
+  display:none;
+}
+.organizationdisplay.open{
+ display:block;
+}
+//Create New Chat//{}
+.newchatcover{
+  width:0;
+  height:169vh;
+  display:block;
+  transition:0.5s;
+  background:black;
+  margin:-39rem -0.2rem 0 30rem;
+  position:fixed;
+  z-index:1;
+}
+.newchatcover #createnewchatheading{
+  background:grey;
+  height:4rem;
+  width:100%;
+  display:none;
+  transition:0.5s;
+  z-index:1;
+}
+.newchatcover p{
+  font-size: 1.2rem;
+  display:none;
+  color:white;
+  position: relative;
+  top:1rem;
+  right:1rem;
+  left:1rem;
+}
+.createnewchatheadingtitle{
+  color: red;
+}
+.newchatcover input {
+  font-size:1rem;
+  background-color:sandybrown;
+  border:1px solid black;
+  color:white;
+  width:30%;
+  height:2.5rem;
+  border-radius:0px 10px 10px 0px;
+  text-align:center;
+  margin:1rem 0 0 0;
+  visibility:hidden;
+}
+.newchatcover #IDsearch{
+  background-color:transparent;
+  background:1px solid transparent;
+  font-size:0.8rem;
+  width:60%;
+  border-radius:0;
+  outline:none;
+}
+.newchatcover hr{
+  background:grey;
+  width:55%;
+  margin-left:-7rem;
+  color:grey;
+  background-color:grey;
+  border:1px solid grey;
+  display:none;
+}
+.newchatcover #findchatp {
+  font-size: 1rem;
+  color: grey;
+}
+.newchatcover.open{
+  width:100%;
+  margin:-39rem 0 0 0;
+}
+.newchatcover.open #createnewchatheading{
+  display:flex;
+  animation:fade 1s ease-in;
+}
+.newchatcover.open p{
+  display:block;
+  animation:fade 1s ease-in;
+}
+.newchatcover.open input{
+  visibility:visible;
+  animation:fade 1s ease-in;
+}
+.newchatcover.open hr{
+  display:block;
+  animation:fade 1s ease-in;
+}
+<===Manage Chat===>{}
+.MCDcondiv{
+  position:relative;
+  display:fixed;
+  top:-25rem;
+  margin:0 0 -20rem 0;
+  overflow-x:hidden;
+  font-size:1.5rem;
+}
+.MCDcon{
+  background-color:black;
+  width:80%;
+  height:10rem;
+}
+.MCDcondiv.hide{
+  display:none;
+}
+#opt1id{
+  position:relative;
+  top:1rem;
+  color:white;
+}
+#opt2id{
+  margin:0.5rem 0 0.5rem 0;
+  color:white;
+}
+#opt3id{
+  margin:0.5rem 0 0.5rem 0;
+  color:white;
+}
+<==For The Find Chat===>{}
+.findchatcontainer{
+  border:1px solid transparent;
+  width:95%;
+  position:relative;
+  z-index:1;
+  height:169vh;
+  display:block;
+  margin:1rem 0 0 30rem;
+  transition:0.5s;
+}
+.findchatcontainer img{
+  border-radius:100rem;
+  position:relative;
+  top:0.3rem;
+}
+.findchatcontainer input{
+  background:transparent;
+  border:1px solid transparent;
+  width:6rem;
+  height:1rem;
+  font-size: 0.7rem;
+  position:relative;
+  top:-1.5rem;
+}
+#findchatusername{
+  text-align:left;
+  width:10rem;
+  font-size:0.9rem;
+  position:relative;
+  right:-0.5rem;
+}
+#findchatage{
+  color:grey;
+  position:relative;
+  top:-3rem;
+  left:-10.4rem;
+}
+#findchatprofession{
+  text-align:left;
+  position:relative;
+  top:-2.7rem;
+  left:3rem;
+  width:10rem;
+}
+#checkpfpbutton{
+  background-color: sandybrown;
+  border-radius:0;
+  position:relative;
+  top:-5.5rem;
+  left:1.5rem;
+  width:30%;
+  height:1.8rem;
+  z-index:2;
+  outline:none;
+  box-shadow:none;
+}
+#sendmessagbtn{
+  background-color: darkgreen;
+  border-radius:0;
+  position:relative;
+  top:-6rem;
+  left:6.7rem;
+  width:30%;
+  height:1.8rem;
+  outline:none;
+  box-shadow:none;
+}
+.findchatcontainer.open{
+  margin:1rem 0 0 0;
+}
+.findchatdisplay {
+  border: 1px solid grey;
+  width: 100%;
+  height: 5rem;
+  border-radius:10px;
+  margin:0 0 10px 0;
+  visibility:hidden;
+  
+}
+.findchatdisplay input{
+  visibility:hidden;
+  display:none;
+}
+.findchatdisplay img{
+  border:1px solid gold;
+  border-radius:50px;
+  visibility:hidden;
+  position:relative;
+  left:0.2rem;
+}
+.findchatdisplay.found{
+  visibility:visible;
+}
+.findchatdisplay.found input{
+  visibility:visible;
+  display:inline;
+}
+.findchatdisplay.found img{
+  visibility:visible;
+}
+
+
+
+<===Check Someones Profile===>{}
+.checkchatprofile{
+  background-color:grey;
+  background-image:url('img/profilebg.jpeg');
+  width:0;
+  height:169vh;
+  transition: width 0.5s ease;
+  position: fixed;
+  z-index:2;
+  left:-20rem;
+  top:-0.5rem;
+}
+.checkchatprofile h4{
+  display:none;
+  margin:1rem 1rem -1rem 1rem;
+  transition:0.5s;
+  font-size:1.2rem;
+}
+.checkchatprofile.open h4{
+  display:block;
+  animation:fade 1.2s ease-in;
+}
+.checkchatprofile.open{
+  width:100%;
+  left:-1rem;
+}
+.checkchatprofile h3{
+  color: darkviolet;
+  display:none;
+  margin:1rem 0 0 0;
+}
+.checkchatprofile.open h3{
+  display:block;
+}
+.checkchatprofile img{
+  border-radius:1000px;
+  border:1px solid gold;
+  display:none;
+  margin:1rem  0 0 0rem;
+  transition:2s;
+  
+}
+.checkchatprofile.open #pfpc{
+  display:block;
+  animation:fade 1s ease-in;
+}
+.checkchatprofile input{
+  display:none;
+  background-color:transparent;
+  text-align:center;
+  border:1px solid transparent;
+  color:white;
+  font-size:1.1rem;
+  margin:1rem 0 0 0;
+  padding:0.5rem 0 0.5rem 0;
+}
+.type1pinput{
+  width:80%;
+}
+.checkchatprofile{
+  width:47%;
+  margin:0 1rem 0 1rem;
+}
+.checkchatprofile.open input{
+  display:block;
+  animation:fade 0.9s ease-in;
+}
+.checkchatprofile hr{
+  border-color:grey;
+  display:none;
+}
+.checkchatprofile #type1hrp{
+  width:80%;
+}
+.checkchatprofile #type2hrp{
+  width:40%;
+  margin:0 1rem 0 1rem;
+}
+.checkchatprofile #type3hrp{
+  width:45%;
+  margin:0 1rem 0 1rem;
+}
+.checkchatprofile #type4hrp{
+  width:50%;
+  margin:0 1rem 0 1rem;
+}
+
+.checkchatprofile.open hr{
+  display:block;
+}
+.checkchatprofile h3{
+  display:none;
+  transition:0.5s;
+}
+.checkchatprofile.open h3{
+  animation:fade 1s ease-in;
+  display:block;
+}
+.checkchatprofile label{
+  color:grey;
+  display:none;
+  transition:0.5s;
+}
+.type1labelp{
+  margin:-0.5rem 4.3rem -0.5rem 3.5rem;
+  display:none;
+}
+.type2labelp{
+  margin:-0.5rem 0 -0.5rem 0;
+}
+.checkchatprofile.open label{
+  display:block;
+  animation:fade 1s ease-in;
+  visibility: visible;
+}
+
+<===Send Message===>{}
+.sendmessagelayout{
+  
+  display:none;
+  transition:1s;
+}
+.sendmessagelayout2{
+  background-image:url('img/spacebg.jpeg');
+  background-size: 120%;
+  width:100%;
+  height:129vh;
+  position:fixed;
+  transition: 0.5s;
+  margin-top:-39.1rem;
+  background-color:black;
+  transition:0.5s;
+  z-index:3;
+  margin-left:30rem;
+  transition:0.5s;
+  overflow-y:scroll;
+}
+.sendmessagelayout input{
+  background-image:none;
+  height:30px;
+  
+}
+#sendmessagelayouthead{
+  display:flex;
+  background:grey;
+  margin-top:0rem;
+  height:5rem;
+}
+.sendmessagelayouthead p{
+  margin:2.2rem 0 0 1rem;
+  font-size:1rem;
+}
+.sendmessagelayouthead input{
+  margin:1.3rem 0 0 0.5rem;
+  height:50px;
+  border:1px solid transparent;
+  background-color:transparent;
+}
+.sendmessagelayouthead img{
+  margin: 1.3rem 0 0 0.5rem;
+  border:0.2px solid gold;
+  border-radius:100px;
+}
+#userinfochatl{
+  position:relative;
+  left:2.4rem;
+  color:white;
+}
+.chatboxcontainer{
+  margin:1rem 0 0 0;
+  width:95%;
+  height:35rem;
+  overflow-y:scroll;
+}
+.chatboxcontainer.overflow{
+  height:31rem;
+  margin:1rem 0 2rem 0;
+}
+#chatboxinput{
+  width:70%;
+  color:white;
+  border-radius:10px;
+  border:1px solid gold;
+  background-color:transparent;
+  
+  outline:none;
+  box-shadow:none;
+}
+#chatboxsender{
+  width:25%;
+  color:white;
+  background-color:transparent;
+  
+  outline:none;
+  box-shadow:none;
+}
+.sendmessagelayout.open{
+  display:block;
+}
+.sendmessagelayout2.open{
+  margin-left:0rem;
+  position:relative;
+  animation:fade 0.5s ease-in;
+}
+
+<==the message highlight==>{}
+.messagehighlightother{
+  background-color:lightgrey;
+  color:black;
+  margin:0.5rem 0 0 -9rem;
+  font-size:1rem;
+  width:50%;
+  height:auto;
+  outline:none;
+  border-radius:3px;
+}
+.messagehighlightmine{
+  background-color:lightblue;
+  color:black;
+  margin:0.5rem 0 0 9rem;
+  font-size:1rem;
+  width:50%;
+  height:auto;
+  outline:none;
+  border-radius:3px;
+}
+.messagehighlightothername{
+  font-size:0.8rem;
+  margin:0 0 -1rem -11rem;
+  border:1px solid transparent;
+  width:40%;
+  background-color:transparent;
+  height:5px;
+  color:white;
+  outline:none;
+}
+.messagehighlightminename{
+  font-size:0.8rem;
+  margin:0 0 -1rem 11rem;
+  border:1px solid transparent;
+  width:40%;
+  background-color:transparent;
+  height:5px;
+  color:white;
+  text-align:right;
+  outline:none;
+}
+<===chat blocking===>{}
+.blockother{
+  display:none;
+  width:100%;
+  border:1px solid gold;
+  height:10rem;
+  margin:-2rem 0 0 -1px;
+}
+.blockother h4{
+  display:none;
+  margin:0.5rem 0 0 0;
+  font-weight:600;
+}
+.blockbyme{
+  display:none;
+  width:100%;
+  border:1px solid gold;
+  height:10rem;
+  margin:-2rem 0 0 -1px;
+}
+.blockbyme h4{
+  display:none;
+  margin:0.5rem 0 0 0;
+  font-weight:600;
+}
+.blockbyme input{
+  display:none;
+}
+.blockother.open{
+  display:block;
+}
+.blockbyme.open{
+  display:block;
+}
+.blockbyme.open h4{
+  display:block;
+}
+.blockbyme.open input{
+  display:block;
+}
+.mainhome #newchatbtn{
+  position:fixed;
+  width:40%;
+  font-size:1rem;
+  background-image:url('img/newcht.jpeg');
+  color:white;
+  background-position: center;
+  border-radius:5px;
+  border:0.1px solid darkviolet;
+  height:3rem;
+  margin:28rem 0 0 12rem;
+  top:6rem;
+  text-align:center;
+  opacity:0.8;
+  z-index:1;
+}
+.mainhome #switchbtn{
+  height:5rem;
+  width:120%;
+  background-image:url('img/bottompart.jpeg');
+  position: fixed;
+  background-position:center;
+  left:-1rem;
+  top:38rem;
+  border:0.2px solid gold;
+  z-index:-1;
+  opacity:0.4;
+}
+.header{
+  height:6rem;
+  width:120%;
+  background-image:url('img/bottompart.jpeg');
+  position: fixed;
+  background-position:center;
+  left:-1rem;
+  top:-2rem;
+  border:0.1px solid gold;
+  opacity:0.4;
+  z-index:-1;
+}
+//For menu of homepage//{}
+.menubtn{
+  width:50px;
+  height:50px;
+  margin:15px;
+  position: relative;
+  top:5px;
+  left:0.8rem;
+}
+.menubtn span{
+  width:40px;
+  background-color: white;
+  height:3px;
+  display:block;
+  margin:5px 0 0 0;
+}
+.menu {
+  width:0px;
+  height:169vh; 
+  position:fixed;
+  background-color: dimgrey;
+  transition:0.5s;
+  z-index:1;
+  margin:-39rem 0 0 0 ;
+}
+.menulogo #menulogo1{
+  display:none;
+}
+.menulogo #menulogoh{
+  display:none;
+}
+.menu #menuprofiledisplay{
+  border-radius:150px;
+  border:1px solid gold;
+  display:none;
+  margin:2rem  0 0 1.3rem;
+  transition:2s;
+}
+.menu #menunamedisplay{
+  font-size:1.2rem;
+  display:none;
+  text-align:center;
+  background-color:transparent;
+  border:1px solid transparent;
+  margin:0.5rem 0 0 0rem;
+  color:gold;
+  width:199px;
+  text-align:center;
+  
+}
+.menu ul li {
+  font-size:1.3rem;
+  display:none;
+  position: relative;
+  padding:10px;
+  transition:0.5s;
+  margin:1rem 0rem 0rem 3.5rem;
+  width:179px;
+  text-align:center;
+  left:-3.5rem;
+}
+.menu #fullyverifybtn{
+  font-size:1rem;
+  width:179px;
+  text-align:center;
+  position:relative;
+  left:-3.5rem;
+  
+}
+.menu #requestedverifybtn{
+  font-size:1rem;
+  width:179px;
+  text-align:center;
+  position:relative;
+  left:-3.5rem; 
+}
+.menu #deleteallbtn{
+  font-size:1rem;
+  width:179px;
+  text-align:center;
+  position:relative;
+  left:-3.5rem; 
+}
+.menu.open {
+  width:200px;
+  
+}
+.menu.open #menuprofiledisplay{
+  display:block;
+  animation:fade 0.6s ease-in;
+}
+.menu.open #menunamedisplay{
+  display:block;
+  animation:fade 0.6s ease-in;
+}
+.menulogo.open #menulogo1{
+  display:block;
+  animation:fade 0.9s ease-in;
+}
+.menulogo.open #menulogoh{
+  display:block;
+  animation:fade 1.2s ease-in;
+}
+.menu.open ul li{
+  display:block;
+  animation:fade 1.5s ease-in;
+}
+
+//Show Profile Of Home//{}
+
+.profileshow{
+  background-color:grey;
+  background-image:url('img/profilebg.jpeg');
+  width:0%;
+  height:169vh;
+  transition: width 0.5s ease;
+  position: fixed;
+  z-index:2;
+  margin:-39.1rem 0 0 0;
+  overflow: hidden;
+    
+}
+.profileshow h4{
+  display:none;
+  margin:1rem 1rem -1rem 1rem;
+  transition:0.5s;
+  font-size:1.2rem;
+}
+.profileshow.open h4{
+  display:block;
+  animation:fade 1.2s ease-in;
+}
+.profileshow.open{
+  width:100%;
+}
+.profileshow h3{
+  color: darkviolet;
+  display:none;
+  margin:1rem 0 0 0;
+}
+.profileshow.open h3{
+  display:block;
+}
+.profileshow #pfp{
+  border-radius:1000px;
+  border:1px solid gold;
+  display:none;
+  margin:1rem  0 0 0rem;
+  transition:2s;
+  
+}
+.profileshow.open #pfp {
+  display:block;
+  animation:fade 1s ease-in;
+}
+.profileshow input{
+  display:none;
+  background-color:transparent;
+  text-align:center;
+  border:1px solid transparent;
+  color:white;
+  font-size:1.1rem;
+  margin:1rem 0 0 0;
+  padding:0.5rem 0 0.5rem 0;
+}
+.type1pinput{
+  width:80%;
+}
+.type2pinput{
+  width:47%;
+  margin:0 1rem 0 1rem;
+}
+.profileshow.open input{
+  display:block;
+  animation:fade 0.9s ease-in;
+}
+.profileshow hr{
+  border-color:grey;
+  display:none;
+}
+.profileshow #type1hrp{
+  width:80%;
+}
+.profileshow #type2hrp{
+  width:40%;
+  margin:0 1rem 0 1rem;
+}
+.profileshow #type3hrp{
+  width:45%;
+  margin:0 1rem 0 1rem;
+}
+.profileshow #type4hrp{
+  width:50%;
+  margin:0 1rem 0 1rem;
+}
+
+.profileshow.open hr{
+  display:block;
+}
+.profileshow h3{
+  display:none;
+  transition:0.5s;
+}
+.profileshow.open h3{
+  animation:fade 1s ease-in;
+  display:block;
+}
+.profileshow label{
+  color:grey;
+  display:none;
+  transition:0.5s;
+}
+.type1labelp{
+  margin:-0.5rem 4.3rem -0.5rem 3.5rem;
+  display:none;
+}
+.type2labelp{
+  margin:-0.5rem 0 -0.5rem 0;
+}
+.profileshow.open label{
+  display:block;
+  animation:fade 1s ease-in;
+  visibility: visible;
+}
+
+
+//Settings Of Home//{}
+.setting{
+  width:0%;
+  height:169vh;
+  position:fixed;
+  transition: 0.5s;
+  margin-top:-39.1rem;
+  background-color:black;
+  transition:0.5s;
+  z-index:2;
+  margin-left:30rem;
+}
+.setting #settinghead{
+  
+}
+.settinghead{
+  height:4rem;
+  
+}
+.setting p{
+  display:none;
+  color:white;
+  transition:0.5s;
+  font-size:1.2rem;
+  margin:1rem;
+  font-weight:400;
+  margin-bottom:-0.5rem;
+}
+.setting h6{
+  display:none;
+  color:white;
+  font-size:1.1rem;
+  transition:0.5s;
+  margin:-1rem 0 0 3.5rem;
+  padding:10px;
+  position:relative;
+  z-index:1;
+  font-weight:200;
+}
+.flexlogo{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  position:relative;
+  right:-1rem;
+  padding:-0.5rem 0rem 0rem 1rem;
+  width:30rem;
+  border:1px solid transparent;
+}
+.setting img{
+  display:none;
+  position:relative;
+  top:1.8rem;
+  filter:invert(5%);
+  z-index:-1;
+}
+.setting #flexlogo{
+  display:none;
+}
+.wrappersetting.gray{
+  opacity:0.8;
+}
+.setting.open{
+  width:100%;
+  
+  margin-left:0;
+}
+.setting.open p{
+  display:block;
+  animation:fade 1.2s ease-in;
+}
+.setting.open h6{
+  display: block;
+  animation:fade 1.2s ease-in;
+}
+.setting.open img{
+  display:block;
+  animation:fade 1.2s ease-in;
+}
+.setting.open #flexlogo{
+  display: block;
+}
+//ChangeBG of home//{}
+.disabled{
+  pointer-events: none;
+  filter: blur(2px);
+}
+.enabled{
+  pointer-events: auto;
+  filter: none;
+}
+.greyarea{
+  background:grey;
+  opacity:1;
+  position:relative;
+  width:100%;
+  height:169vh;
+}
+.changebg{
+  width:100%;
+  height:13rem;
+  background-color:dimgrey;
+  margin-top:28rem;
+  transition:0.5s;
+  position:fixed;
+  z-index:4;
+}
+.changebg ul li{
+  display:none;
+  padding:1rem;
+  font-size:1.1rem;
+  width:4rem;
+}
+.changebg input{
+  background-color:transparent;
+  border:1px solid transparent;
+  font-size:1.1rem;
+  text-align:center;
+  position:relative;
+  margin:0 0 0 10rem;
+  color: lightgrey;
+  width:5rem;
+  display:none;
+}
+.changebg.open{
+  height:13rem;
+  width:100%;
+  margin-top:15rem;
+}
+.changebg.open ul li{
+  display:block;
+}
+.changebg.open input{
+  display:block;
+}
+
+//Different Background For User//{}
+//Light Theme//{}
+body.light{
+  background-color:white;
+  background-image:none;
+  color:black;
+}
+.menubtn.light span{
+  background:black;
+}
+.menu.light{
+  color:black;
+}
+.menu.light ul li{
+  color:black;
+}
+.profile.light{
+  
+}
+.setting.light{
+  color:black;
+  background-color:white;
+}
+.setting.light p{
+  color:black;
+}
+.setting.light h6{
+  color: black;
+}
+.changebg.light{
+  color:black;
+  background-color:white;
+}
+.wrappersetting.light{
+  color:black;
+  background-color:white;
+  background:white;
+}
+//Dark Theme//{}
+body.dark{
+  background-color:black;
+  background-image:none;
+  color:white;
+}
+.menu.dark{
+  color:white;
+}
+.menu.dark ul li{
+  color:white;
+}
+.profile.dark{
+  
+}
+.setting.dark{
+  color:white;
+  background-color:black;
+}
+.setting.dark p{
+  color:white;
+}
+.setting.dark h6{
+  color: white;
+}
+.changebg.dark{
+  color:black;
+  background-color:white;
+}
+.wrappersetting.dark{
+  color:white;
+  background-color:black;
+  background:black;
+}
+//Space Theme//{}
+body.space{
+  
+}
+.menu.space{
+  
+}
+.profile.space{
+  
+}
+.setting.space{
+  
+}
+
+.containeroutside{
+  display:none;
+  visibility:none;
+}
+
+
+
+
+}
+@media only screen and (min-width:451px){
+.container{
+  display:none;
+  visibility:hidden;
+}
+.container p{
+  display:none;
+  visibility:hidden;
+}
+.container div{
+  display:none;
+  visibility:hidden;
+}
+.containeroutside{
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  vertical-align: center;
+  height:200px;
+  position:relative;
+  margin:5rem 0 0 0;
+  
+}
+.containeroutside h1{
+  font-size:3rem;
+  
+}
+.containeroutside h2{
+  font-size:2.5rem;
+}
+.containeroutside h3{
+  font-size:2.5rem;
+}
+}

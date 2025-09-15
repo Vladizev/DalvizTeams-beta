@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VerificationForm Dalviz</title>
+  <link rel="stylesheet" href="style0.css"></link>
+  <link rel="icon" href="/img/browserlogo.jpg" type="image/x-icon">  
+</head>
+<body>
+  <center>
+  <div id="container" class="container">
+      
+  <center>
+  <div style="display:flex;justify-content:center;align-items:center;margin:2rem 25px 1rem 25px">
+  <img src="img/logo.png" height="40" width="40" style="margin-right:0.5rem">
+  <h3>Dalviz Verification Form</h3>
+  </div>
+  
+    <form>
+    
+
+  <input class="type1input" placeholder="First Name" id="firstname">
+  <input class="type1input" placeholder="Last Name" id="lastname"><br>
+  
+  <div style="display:flex">
+  <hr class="type1label">
+  <hr class="type1label">
+  </div>
+  <br>
+  
+  <input type="email" class="type2input" placeholder="Email" id="email"><br>
+  
+  <hr class="type2label">
+
+  <h4 style="margin:2rem 0 0 0">Please Submit The Following Documents</h4>
+  
+  <input class="type4input" placeholder="No ID Yet" id="submittedIDindicator" readonly>
+  <input class="type41input" placeholder="No Documents Yet" id="submittedcertiindicator" readonly><br>
+  
+  <div style="display:flex">
+  <hr class="type4label">
+  <hr class="type41label">
+  </div>
+  <br>
+  
+  <input type="file" id="IDfilehandler" style="display:none" onchange="forindicator1()">
+  <input type="file" id="certificatefilehandler" style="display:none" onchange="forindicator2()">
+  
+  <input type="button" value="Submit Your ID" onclick="chooseID()" class="type4btn" id="submitidbtn">
+  <input type="button" value="Submit Your Diploma/Valid Certificate" onclick="chooseCerticate()" class="type41btn" id="submitcertibtn">
+  
+  <h4 style="margin-top: 3rem;"><a href="home.html">Click To Go Back</a></h4>
+  <input type="button" value="Verify Your Account" class="loginbtn" onclick="submitverification()" style="margin:2rem 0 0 0">
+  </form>
+  
+  </div>
+  </center>
+  
+  
+   <div class="containeroutside" id="containeroutside">
+    <div class="verticalcenter" id="verticalcenter">
+  <center>
+    <img src="/img/logo.png" width="400" height="400">
+    <h1>This Is Only Available On Phones</h1>
+    <h2>Please Use Phone For The App</h2>
+    <h2>Thank You.</h2>
+  </center>
+    </div>
+  </div>
+  <script src="javascript.js"></script>
+</body>
+
+</html>

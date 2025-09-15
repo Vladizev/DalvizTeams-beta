@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register Dalviz</title>
+  <link rel="stylesheet" href="style0.css"></link>
+  <link rel="icon" href="/img/browserlogo.jpg" type="image/x-icon">
+</head>
+<body>
+  <div id="container" class="container">
+      
+  <center>
+  <div style="display:flex;justify-content:center;align-items:center;margin:2rem 25px 1rem 25px">
+  <img src="img/logo.png" height="40" width="40" style="margin-right:0.5rem">
+  <h3>Dalviz Register</h3>
+  </div>
+  
+  <form>
+    
+
+  <input class="type1input" placeholder="First Name" id="firstname">
+  <input class="type1input" placeholder="Last Name" id="lastname"><br>
+  
+  <div style="display:flex">
+  <hr class="type1label">
+  <hr class="type1label">
+  </div>
+  <br>
+  
+  <input type="email" class="type2input" placeholder="Email" id="email"><br>
+  
+  <hr class="type2label">
+
+  <input type="password" class="type1input" placeholder="Password" id="password">
+  <input type="password" class="type1input" placeholder="Confirm Your Password" id="password2"><br>
+  
+  <div style="display:flex;">
+  <hr class="type1label">
+  <hr class="type1label">
+  </div>
+  
+  <br>
+  <input type="number" placeholder="Phone Number" class="type1input" id="phonenumber">
+  <select class="type1input" id="profession" style="font-size:0.7rem;color:grey;margin-left:1.3rem" onchange="optionselect()">
+    <option disabled selected>Select Your Profession</option>
+    <option value="Admin">Admin</option>
+    <option value="Therapist">Therapist</option>
+    <option value="Psychiatrist">Psychiatrist</option>
+    <option value="Professor">Professor</option>
+    <option value="Teacher">Teacher</option>
+    <option value="Student">Student</option>
+    <option value="Etc. Please Specify">Etc. Please Specify</option>
+  </select><br>
+  
+  <div style="display:flex">
+  <hr class="type1label">
+  <hr class="type1label">
+  </div>
+  
+  <div id="extraprofession"></div>
+  
+  <input type="number" placeholder="Day" class="type3input" id="day">
+  <input type="number" placeholder="Month" class="type3input" id="month" style="margin-left:0.5rem">
+  <input type="number" placeholder="Year" class="type3input" id="year">
+  
+  <div style="display:flex;">
+  <hr class="type3label">
+  <hr class="type3label">
+  <hr class="type3label">
+  </div>
+  
+  <h4 style="margin-top: 3rem;">Already Signed-up? <a href="index.html">Click To Go Back</a></h4>
+  <input type="button" value="Register Your Account" class="loginbtn" onclick="register()" style="margin:2rem 0 0 0">
+  </form>
+  </center>
+  </div>
+  
+    <div class="containeroutside" id="containeroutside">
+    <div class="verticalcenter" id="verticalcenter">
+  <center>
+    <img src="/img/logo.png" width="400" height="400">
+    <h1>This Is Only Available On Phones</h1>
+    <h2>Please Use Phone For The App</h2>
+    <h2>Thank You.</h2>
+  </center>
+    </div>
+  </div>
+  
+  
+  <script src="javascript.js">
+  </script>
+</body>
+
+</html>

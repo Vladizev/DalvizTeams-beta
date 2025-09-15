@@ -1,0 +1,178 @@
+@media only screen and (max-width:450px){
+
+//The Homepage Of App//{}
+
+body{
+  color:white;
+  background-color: black;
+  background-image: none;
+  font-family: 'Times New Roman', Times, serif;
+  background-size:100% 300%;
+}
+*{
+  padding:0;
+  margin:0;
+  font-family: 'Times New Roman', Times, serif;
+}
+.inputinfo{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:80%;
+  height:50px;
+  text-align:center;
+  font-size:1rem;
+  outline:none;
+}
+.loginbtn{
+  background-color: sandybrown;
+  border-radius:5px;
+  width:50%;
+  height:2rem;
+  color:white;
+  font-weight:800;
+  margin:1rem 0 1rem 0;
+}
+.para{
+  font-size:1rem;
+}
+.logohome{
+  margin:1rem 0 2rem 0;
+}
+.separator{
+  height:0.2px;
+  background-color:grey;
+  border-color:grey;
+}
+//The Register Page Of The App//{}
+
+.type1input{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:39%;
+  height:50px;
+  text-align:center;
+  font-size:0.8rem;
+  outline:none;
+  margin:1rem 1rem 0rem 1rem;
+}
+.type2input{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:80%;
+  height:50px;
+  text-align:center;
+  font-size:0.8rem;
+  outline:none;
+}
+.type3input{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:26.66%;
+  height:50px;
+  text-align:center;
+  font-size:0.8rem;
+  outline:none;
+  margin:1rem 0.4rem 0rem 0.5rem;
+}
+.type1label{
+  margin:0 0.5rem 0 1rem;
+  width:3000px;
+  border-color:grey;
+}
+.type2label{
+  width:300px;
+  border-color:grey;
+}
+.type3label{
+  margin:0 0.3rem 0 1.2rem;
+  width:90px;
+  border-color:grey;
+}
+
+.containeroutside{
+  display:none;
+  visibility:none;
+}
+}
+
+@media only screen and (min-width:451px){
+
+.container{
+  display:none;
+  visibility:hidden;
+}
+.container p{
+  display:none;
+  visibility:hidden;
+}
+.container div{
+  display:none;
+  visibility:hidden;
+}
+.containeroutside{
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  vertical-align: center;
+  height:200px;
+  position:relative;
+  margin:5rem 0 0 0;
+}
+.containeroutside h1{
+  font-size:3rem;
+}
+.containeroutside h2{
+  font-size:2.5rem;
+}
+.containeroutside h3{
+  font-size:2.5rem;
+}
+}
+<===Verification Page===>{}
+.type4input{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:20%;
+  height:50px;
+  text-align:center;
+  font-size:0.8rem;
+  outline:none;
+  margin:1rem 2rem 0 0rem;
+}
+.type41input{
+  background-color:transparent;
+  border:1px solid transparent;
+  color:white;
+  width:60%;
+  height:50px;
+  text-align:center;
+  font-size:0.8rem;
+  outline:none;
+}
+.type4label{
+  margin:0 1rem 0 0.5rem;
+  width:1200px;
+  border-color:grey;
+}
+.type41label{
+  margin:0 0.5rem 0 0;
+  width:3000px;
+  border-color:grey;
+}
+.type4btn{
+  background:darkred;
+  border:1px solid transparent;
+  color: black;
+  width:30%;
+}
+.type41btn{
+  background:darkred;
+  border:1px solid transparent;
+  color: black;
+  width:68%;
+}

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Dalviz</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img/browserlogo.jpg" type="image/x-icon">
+</head>
+<body>
+  <script src="/myownlanguage.js"></script>
+  
+  <div id="container" class="container">
+    
+    
+  <div class="menubtn" onclick="showmenu()" id="menubtn">
+    <span class="line"></span>
+    <span class="line"></span>
+    <span class="line"></span>
+  </div>
+  
+  <center>
+    <div class="managechatcon" onclick="managechat()">
+      <img src="img/settingicons/chat.png" class="managechat" id="managechat" width="30" height="30"><br>
+      <input value="Manage Chats" readonly disabled class="mchatlabel">
+    </div>
+  </center>
+  
+  <div class="mainhome" id="mainhome" onclick="">
+    <div clas="largespace" style="margin:0rem 0 0 0"></div>
+    <div class="header" id="header">
+      </div>
+    
+    <input type="button" value="Start New Chat" class="newchatbtn" id="newchatbtn" onclick="newchat()">
+    
+    <div style="position:relative;bottom:-15px;">
+    <center>
+      <hr style="width:95%;opacity:0.5;margin:0 0 10px 0;">
+      <hr style="width:70%;opacity:0.5;margin:0 0 10px 0;">
+    </center>
+    </div>
+    
+    <div class="recentchatdisplay" id="recentchatdisplay">
+      
+      
+      
+    </div>
+    
+    <div class="organizationdisplay" id="organizationdisplay">
+
+    </div>
+    
+    <div class="switchbtn footer" id="switchbtn"></div>
+  </div>
+  
+  <div class="newchatcover" id="newchatcover">
+    <div id="createnewchatheading" class="createnewchatheading"><p onclick="newchat()">Back</p> <p style="margin:0 0 0 3rem">Create New Chat</p></div>
+    
+    <center>
+    <input type="text" class="idinput" id="IDsearch" placeholder="Type The ID Here To Start Chat">
+    <input type="button" value="Search" onclick="chatsearch()">
+    <hr>
+    </center>
+    
+    <p class="findchatp" id="findchatp">Results</p>
+    <center>
+    <div class="findchatcontainer" id="findchatcontainer">
+      <div class="findchatdisplay" id="findchatdisplay">
+        <img src="img/defaultpfp.jpeg" height="70" width="70" id="findchatpfp" name="false">
+        <input type="text" value="Username" readonly disabled id="findchatusername" class="findchatinputs">
+        <input tyle="text" value="50 Years Old" readonly disabled id="findchatage" class="findchatinputs">
+        <input type="text" value="Psychiatrist" readonly disabled id="findchatprofession" class="findchatinputs">
+        
+        <input value="Check Profile" id="checkpfpbutton" onclick="checkprofile(name)"  readonly>
+        <input value="Send Message" id="sendmessagbtn" onclick="sendmessage(name)" readonly>  
+      </div>
+    </div>
+    </center>
+  </div>
+    <div class="checkchatprofile" id="checkchatprofile">
+      <ul>
+        <h4 onclick="checkprofile(name)">Back</h4>
+        <center>
+          <h3>Profile</h3>
+          <img src="img/defaultpfp.jpg" width="170" height="170" id="pfpc">
+          <input value="Not Logged" id="profilenamec" class="type1pinput" style="color:gold;font-weight:1000;margin:-0.3rem 0 0 0;font-size:1.3rem" readonly disabled>
+          <input value="Verified or Not " id="profilev" class="type1pinput" readonly disabled>
+          <input value="UserID: " id="profileidc" class="type1pinput" readonly disabled>
+          <hr id="type1hrp">
+          <br>
+
+          <div style="display:flex">
+            <label class="type1labelp" id="type1labelp">Birthday</label>
+            <label class="type1labelp" id="type1labelp">Age</label>
+          </div>
+
+          <div style="justify-content: center; align-content: center;display: flex;margin:">
+            <input type="text" value="Not Logged" id="profilebirthdayc" class="type2pinput" readonly disabled>
+            <input type="text" value="Not Logged" id="profileagec" class="type2pinput" readonly disabled>
+          </div>
+
+          <div style="display:flex">
+            <hr id="type2hrp">
+            <hr id="type2hrp">
+          </div>
+          <br>
+
+          <label style="type2labelp">Profession</label>
+          <input value="Not Logged" id="profileprofessionc" class="type1pinput" readonly disabled>
+          <hr id="type3hrp">
+          <br>
+          <label class="type2labelp">Phone Number</label>
+          <input value="Not Logged" id="profilephonenumberc" class="type1pinput" readonly disabled>
+          <hr id="type4hrp">
+        </center>
+      </ul>
+    </div>
+   
+  <div class="menu" id="menu">
+    <ul>
+        <div style="display:flex;justify-content:center;align-items:center;margin:2rem 25px 1rem 25px" id="menulogo" class="menulogo" onclick="showmenu()">
+        <img src="img/logo.png" height="40" width="40" style="margin-right:0.5rem" id="menulogo1">
+        <h6 id="menulogoh">Dalviz Institute Of Science And Humanities</h6>
+      </div>
+      <img src="img/defaultpfp.jpg" class="menuprofiledisplay" id="menuprofiledisplay" width="150" height="150">
+      
+      <input type="text" value="Not Signed-In" id="menunamedisplay" readonly disabled>
+      
+      <li onclick="showmenu()" style="margin:0 0 0 3.4rem">Close</li>
+      <li onclick="showprofile()">Profile</li>
+      <li onclick="showsetting()">Settings</li>
+      <li onclick="fullyverify()" class="type2li" id="fullyverifybtn">
+        Fully Verify Account
+      </li>
+      <li onclick="requestedverify()" class="type2li" id="requestedverifybtn">
+        Requested Verification
+      </li>
+      <li onclick="deleteall()" class="type2li" id="deleteallbtn">Delete Everything</li>
+    </ul>
+  </div>
+  
+  
+  <div id="profileshow" class="profileshow">
+    <ul>
+      <h4 onclick="showprofile()">Back</h4>
+      <center>
+      <h3>Profile</h3>
+      <img src="img/defaultpfp.jpg" width="170" height="170" id="pfp" onclick="changeprofile()"><input type="file" id="pfpchangefileholder" style="display:none;" onchange="imagehandle()">
+      <input value="Not Logged" id="profilename" class="type1pinput" style="color:gold;font-weight:1000;margin:-0.3rem 0 0 0;font-size:1.3rem" readonly disabled>
+      <input value="Verified Or Not" id="profileverificationindicator" class="type1pinput" style="color:gold;font-weight:500;margin:-0.8rem 0 0 0;font-size:1rem" readonly disabled>
+      
+      <input value="UserID: " id="profileid" class="type1pinput" readonly disabled>
+      <hr id="type1hrp">
+      <br>
+      
+      <div style="display:flex">
+      <label class="type1labelp" id="type1labelp">Birthday</label>
+      <label class="type1labelp" id="type1labelp">Age</label>
+      </div>
+      
+      <div style="justify-content: center; align-content: center;display: flex;margin:">
+      <input type="text" value="Not Logged" id="profilebirthday" class="type2pinput" readonly disabled>
+      <input type="text" value="Not Logged" id="profileage" class="type2pinput" readonly disabled>
+      </div>
+      
+      <div style="display:flex">
+        <hr id="type2hrp">
+        <hr id="type2hrp">
+      </div>
+      <br>
+      
+      <label style="type2labelp">Profession</label>
+      <input value="Not Logged" id="profileprofession" class="type1pinput" readonly disabled>
+      <hr id="type3hrp">
+      <br>
+      <label class="type2labelp">Phone Number</label>
+      <input value="Not Logged" id="profilephonenumber" class="type1pinput" readonly disabled>
+      <hr id="type4hrp">
+      
+      <input type="button" onclick="confirmpfp()" value="Confirm">
+      </center>
+    </ul>
+  </div>
+  
+
+  <div class="setting" id="setting">
+    <div id="wrappersetting" class="wrappersetting" style="position:relative;z-index:4;height:169vh;width:100%;">
+      
+    <div style="display:flex;background-color:dimgrey;" id="settinghead" class="settinghead">
+    <p onclick="showsetting()">Back</p>
+    <p style="margin-left:4.3rem">Settings</p>
+    </div>
+    
+    <p>User's Preference</p>
+    
+      <div id="flexlogo" class="flexlogo" onclick="underwork()">
+      <img src="img/settingicons/changebg.png" width="50" height="50">
+      <h6>
+        Change Background
+      </h6>
+      </div>
+      
+      <div id="flexlogo" class="flexlogo" onclick="underwork()">
+      <img src="img/settingicons/notification.png" width="45" height="45">
+      <h6>
+        Notification Control
+      </h6>
+      </div>
+      
+      <div id="flexlogo" class="flexlogo" onclick="underwork()">
+        <img src="img/settingicons/chat.png" width="45" height="45">
+        <h6>
+          Chats
+        </h6>
+      </div>
+      
+      <p>Others</p>
+      <div id="flexlogo" class="flexlogo" onclick="logout()">
+        <img src="img/settingicons/logout.png" width="50" height="50">
+        <h6 id="logoutlabel">
+          Sign-Out
+        </h6>
+      </div>
+      
+  </div>
+  <div class="changebg" id="changebgopt">
+    <ul>
+      <div class="f" onclick="spacebg()">
+      <li>Space</li>
+      <input id="bgselector1" value="Selected" disabled readonly>
+      </div>
+      
+      <div class="f" onclick="darkbg()">
+        <li>Dark  </li>
+        <input id="bgselector2" value="" disabled readonly>
+      </div>
+      
+      <div class="f" onclick="lightbg()">
+        <li>Light  </li>
+        <input id="bgselector3" value="" disabled readonly>
+      </div>
+
+    </ul>
+  </div>
+  
+  
+  </div>
+  
+     <div id="sendmessagelayout" class="sendmessagelayout">
+       <div id="sendmessagelayout2" class="sendmessagelayout2">
+       <div class="sendmessagelayouthead" id="sendmessagelayouthead">
+         <p onclick="sendmessage()" id="sendmessageback">Back</p>
+         <img src="" height="50" width="50" id="chatreceiverpfp">
+         <input type="button" value="Name Of Receiver" readonly id="chatlayoutname">
+         <input type="button" value="User Info" readonly id="userinfochatl" onclick="showinfochat()">
+       </div>
+       
+       <center>
+       <div class="chatboxcontainer" id="chatboxcontainer">
+         <input class="messagehighlightothername" id="othername" value="Sample Name">
+         <div class="messagehighlightother">This is a sample  message only</div>
+       </div>
+       
+       <input id="chatboxinput" placeholder="Type Your Message Here">
+       <input type="button" value="Send" id="chatboxsender" onclick="sendthemessage(name)">
+       
+       <center>
+       <div id="blockdisplay" class="blockdisplay">
+       <div class="blockother" id="blockother">
+         <h4>You Can't Message This User</h4>
+       </div>
+       
+       <div class="blockbyme" id="blockbyme">
+         <h4>You Blocked This User</h2>
+         You Can't Message This User Anymore
+         <input type="button" value="Click Here To Unblock The User" onclick="unblock(id)" id="unblockbtn" class="unblockbtn">
+       </div>
+       </div>
+       </center>
+       </center>
+     </div>
+  
+  </div>
+  <div id="container2"></div>
+  </div>
+  
+  <div class="containeroutside" id="containeroutside">
+    <div class="verticalcenter" id="verticalcenter">
+  <center>
+    <img src="img/logo.png" width="400" height="400">
+    <h1>This Is Only Available On Phones</h1>
+    <h2>Please Use Phone For The App</h2>
+    <h2>Thank You.</h2>
+  </center>
+    </div>
+  </div>
+  
+  <script src="storage.js"></script>
+  <script src="javascript.js"></script>
+</body>
+
+</html>
